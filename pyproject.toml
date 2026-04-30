@@ -1,0 +1,10 @@
+[project]
+name = "turni"
+version = "0.1.0"
+description = "Generazione automatica turni mensili con ottimizzazione ILP"
+requires-python = ">=3.11"
+dependencies = [
+    "pulp>=2.7",
+    "openpyxl>=3.1",
+    "reportlab>=4.1",
+]
